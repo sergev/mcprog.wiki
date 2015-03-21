@@ -14,29 +14,29 @@
 Скорость прошивки дана для записи 32-битной flash-памяти на плате Элвис MC-24R\_EM утилитой MCPROG под операционной системой Linux.
 
 # Элвис USB-JTAG #
-| ![http://mcprog.googlecode.com/svn/wiki/images/usb-jtag.jpg](http://mcprog.googlecode.com/svn/wiki/images/usb-jtag.jpg) |
+| ![usb-jtag.jpg](https://raw.githubusercontent.com/wiki/sergev/mcprog/images/usb-jtag.jpg) |
 |:------------------------------------------------------------------------------------------------------------------------|
 
 Адаптер имеет очень высокую скорость пересылки данных. Поддерживается фирменной утилитой отладки Элвис MDB и средой разработки MCStudio.
 
 # Элвис JTAG-EPP #
-| ![http://mcprog.googlecode.com/svn/wiki/images/jtag-epp.jpg](http://mcprog.googlecode.com/svn/wiki/images/jtag-epp.jpg) |
+| ![jtag-epp.jpg](https://raw.githubusercontent.com/wiki/sergev/mcprog/images/jtag-epp.jpg) |
 |:------------------------------------------------------------------------------------------------------------------------|
 
 Адаптер, подключающийся к параллельному порту. Есть проблемы совместимости: не всякий параллельный порт годится.
 
 # Olimex ARM-USB-Tiny #
-| ![http://mcprog.googlecode.com/svn/wiki/images/arm-usb-tiny.jpg](http://mcprog.googlecode.com/svn/wiki/images/arm-usb-tiny.jpg) |
+| ![arm-usb-tiny.jpg](https://raw.githubusercontent.com/wiki/sergev/mcprog/images/arm-usb-tiny.jpg) |
 |:--------------------------------------------------------------------------------------------------------------------------------|
 
 Недорогой универсальный USB-программатор. Несмотря на название, годится не только для процессоров ARM, а для любых архитектур. Поддерживается утилитой OpenOCD. Для процессоров Мультикор требуется переходник по следующей схеме:
 
-![http://mcprog.googlecode.com/svn/wiki/images/prog-olimex-tiny.png](http://mcprog.googlecode.com/svn/wiki/images/prog-olimex-tiny.png)
+![prog-olimex-tiny.png](https://raw.githubusercontent.com/wiki/sergev/mcprog/images/prog-olimex-tiny.png)
 
 # Самодельный Bitbang-JTAG #
-| ![http://mcprog.googlecode.com/svn/wiki/images/ft232rl-breakout.jpg](http://mcprog.googlecode.com/svn/wiki/images/ft232rl-breakout.jpg) |
+| ![ft232rl-breakout.jpg](https://raw.githubusercontent.com/wiki/sergev/mcprog/images/ft232rl-breakout.jpg) |
 |:----------------------------------------------------------------------------------------------------------------------------------------|
 
 Простой самодельный адаптер. Схема приведена ниже. Скорость о-о-очень низкая. Отлаживаться весьма некомфортно, а прошивка flash-памяти занимает слишком много времени.
 
-![http://mcprog.googlecode.com/svn/wiki/images/prog-bitbang-sch.png](http://mcprog.googlecode.com/svn/wiki/images/prog-bitbang-sch.png)
+![prog-bitbang-sch.png](https://raw.githubusercontent.com/wiki/sergev/mcprog/images/prog-bitbang-sch.png)

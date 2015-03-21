@@ -1,4 +1,5 @@
 # Утилита MCREMOTE #
+
 Утилита MCREMOTE предназначена для отладки программного обеспечения микроконтроллеров [Элвис Мультикор](http://multicore.ru/index.php?id=27) с использованием отладчика [GDB](http://ru.wikipedia.org/wiki/Gdb).
 В качестве программатора используется [адаптер USB- или LPT-JTAG](adapters_ru).
 
@@ -18,7 +19,7 @@
 
 
 # Исходные тексты #
-Исходные тексты распространяются на условиях лицензии GPL. Их можно скачать через SVN командой:
+Исходные тексты распространяются на условиях лицензии GPL. Их можно скачать через Git командой:
 ```
-svn checkout http://mcprog.googlecode.com/svn/trunk/ mcprog
+git clone https://github.com/sergev/mcprog.git
 ```

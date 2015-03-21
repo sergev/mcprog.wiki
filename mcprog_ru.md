@@ -92,16 +92,16 @@ default = mc24em-10
 
 
 # Скачать #
-Версию для Windows можно скачать [здесь](http://mcprog.googlecode.com/files/mcprog-2009-07-30.zip). Потребуется установить драйвер GIVEIO,
+Версию для Windows можно скачать [здесь](https://raw.githubusercontent.com/wiki/sergev/mcprog/files/mcprog-2009-07-30.zip). Потребуется установить драйвер GIVEIO,
 позволяющий прямой доступ к параллельному порту:
   1. Кладём giveio.sys в C:\WINDOWS\system32\drivers\
   1. Запускаем install.reg
   1. Перезагружаемся
 
-Версию для Linux можно скачать [здесь](http://mcprog.googlecode.com/files/mcprog-2009-07-30.tgz).
+Версию для Linux можно скачать [здесь](https://raw.githubusercontent.com/wiki/sergev/mcprog/files/mcprog-2009-07-30.tgz).
 
 # Исходные тексты #
-Исходные тексты распространяются на условиях лицензии GPL. Их можно скачать через SVN командой:
+Исходные тексты распространяются на условиях лицензии GPL. Их можно скачать через Git командой:
 ```
-svn checkout http://mcprog.googlecode.com/svn/trunk/ mcprog
+git clone https://github.com/sergev/mcprog.git
 ```
