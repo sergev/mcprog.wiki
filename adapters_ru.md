@@ -1,0 +1,42 @@
+# Программаторы для процессоров Элвис Мультикор #
+
+Для программирования и отладки систем на микропроцессорах Мультикор MIPS32 традиционно используются программаторы НПЦ "Элвис": [USB-JTAG](http://multicore.ru/index.php?id=667) и [JTAG-EPP](http://multicore.ru/index.php?id=54). Но есть и альтернативные варианты: [Olimex ARM-USB-Tiny](http://www.olimex.com/dev/arm-usb-tiny.html) и [Bitbang-JTAG](http://vak.ru/doku.php/proj/bitbang/bitbang-jtag).
+
+Сравнительные характеристики:
+
+| **Адаптер** | **Интерфейс** | **Скорость прошивки** | **Шаг в отладчике** | **Цена**      |
+|:-------------------|:-----------------------|:--------------------------------------|:---------------------------------|:------------------|
+| USB-JTAG  | USB         | 24 кбайт/сек        | доли секунды      | 35 тыс.руб. |
+| JTAG-EPP  | LPT         | 4 кбайт/сек         | (?)               | 17 тыс.руб. |
+| ARM-USB-Tiny | USB      | 3.5 кбайт/сек       | 1 секунда         | [4 тыс.руб.](http://chipdip.ru/product1/1804429022.aspx) или [$52](http://www.sparkfun.com/commerce/product_info.php?products_id=8278) |
+| Bitbang-JTAG | USB      | 40 байт/сек         | 6 секунд          | [1600 руб.](http://chipdip.ru/product0/9000043502.aspx) или [$13](http://www.sparkfun.com/commerce/product_info.php?products_id=718) |
+
+Скорость прошивки дана для записи 32-битной flash-памяти на плате Элвис MC-24R\_EM утилитой MCPROG под операционной системой Linux.
+
+# Элвис USB-JTAG #
+| ![http://mcprog.googlecode.com/svn/wiki/images/usb-jtag.jpg](http://mcprog.googlecode.com/svn/wiki/images/usb-jtag.jpg) |
+|:------------------------------------------------------------------------------------------------------------------------|
+
+Адаптер имеет очень высокую скорость пересылки данных. Поддерживается фирменной утилитой отладки Элвис MDB и средой разработки MCStudio.
+
+# Элвис JTAG-EPP #
+| ![http://mcprog.googlecode.com/svn/wiki/images/jtag-epp.jpg](http://mcprog.googlecode.com/svn/wiki/images/jtag-epp.jpg) |
+|:------------------------------------------------------------------------------------------------------------------------|
+
+Адаптер, подключающийся к параллельному порту. Есть проблемы совместимости: не всякий параллельный порт годится.
+
+# Olimex ARM-USB-Tiny #
+| ![http://mcprog.googlecode.com/svn/wiki/images/arm-usb-tiny.jpg](http://mcprog.googlecode.com/svn/wiki/images/arm-usb-tiny.jpg) |
+|:--------------------------------------------------------------------------------------------------------------------------------|
+
+Недорогой универсальный USB-программатор. Несмотря на название, годится не только для процессоров ARM, а для любых архитектур. Поддерживается утилитой OpenOCD. Для процессоров Мультикор требуется переходник по следующей схеме:
+
+![http://mcprog.googlecode.com/svn/wiki/images/prog-olimex-tiny.png](http://mcprog.googlecode.com/svn/wiki/images/prog-olimex-tiny.png)
+
+# Самодельный Bitbang-JTAG #
+| ![http://mcprog.googlecode.com/svn/wiki/images/ft232rl-breakout.jpg](http://mcprog.googlecode.com/svn/wiki/images/ft232rl-breakout.jpg) |
+|:----------------------------------------------------------------------------------------------------------------------------------------|
+
+Простой самодельный адаптер. Схема приведена ниже. Скорость о-о-очень низкая. Отлаживаться весьма некомфортно, а прошивка flash-памяти занимает слишком много времени.
+
+![http://mcprog.googlecode.com/svn/wiki/images/prog-bitbang-sch.png](http://mcprog.googlecode.com/svn/wiki/images/prog-bitbang-sch.png)
